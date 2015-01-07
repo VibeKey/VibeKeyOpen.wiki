@@ -14,11 +14,17 @@ Browse in the right-hand pane to `/mnt/storage/music`.  All music is stored unde
 
 ## Via SecureCRT or SSH
 
+Use the command `mkdir` to make new folders.  Example: `mkdir Pop` would make a new folder called Pop in the current directory.
+
 ## Via SecureFX
+
+
 
 # How to change folders
 
 ## Via SecureCRT or SSH
+
+Use the command `cd` to change the current directory you are currently accessing.  Example: if I am currently in `/root` and I execute the command `cd /mnt/storage/music`, I would now be in the `/mnt/storage/music` directory.
 
 ## Via SecureFX
 
