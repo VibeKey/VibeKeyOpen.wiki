@@ -41,3 +41,8 @@ This can only be done via SecureCRT or SSH.
 # How to upload songs
 
 This can only be done via SecureFX.
+
+# How to live stream a mix
+
+In this tutorial, we'll be using [Mixxx](http://www.mixxx.org), a piece of cross-platform, free DJ software.  You can also use your own DJ software (e.g. Virtual DJ, Traktor, etc.) and be able to get similar results, but this guide will not specifically cover them.
+
