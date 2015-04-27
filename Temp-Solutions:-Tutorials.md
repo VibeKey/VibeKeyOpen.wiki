@@ -44,5 +44,11 @@ This can only be done via SecureFX.
 
 # How to live stream a mix
 
-In this tutorial, we'll be using [Mixxx](http://www.mixxx.org), a piece of cross-platform, free DJ software.  You can also use your own DJ software (e.g. Virtual DJ, Traktor, etc.) and be able to get similar results, but this guide will not specifically cover them.
+In this tutorial, we'll be using [Mixxx](http://www.mixxx.org), a piece of cross-platform, free DJ software.  You can also use your own DJ software (e.g. Virtual DJ, Traktor, etc.) and may be able to get similar results, but this guide will not specifically cover them.
 
+Install Mixxx from the link above, and open it.  It should look something like this: ![alt text](https://github.com/VibeKey/VibeKeyOpen/blob/master/Documentation/Pictures/Mixxx_Home_Screen.png "Mixxx main screen")
+
+Click on `Options>Preferences` and click on **Live Broadcasting**
+![alt text](https://github.com/VibeKey/VibeKeyOpen/blob/master/Documentation/Pictures/Live_Broadcasting.png "Mixxx live broadcasting")
+
+Fill the options in as you see in the picture.  The password is `MotherDJBot`.  The Mount parameter corresponds to the channel name.  Set the 
