@@ -10,14 +10,14 @@ User level identifies what kind of user the user is.  Currently there are define
 # Media
 
 ### Id
-**Type: **
+**Type:**
 INT
-**Size: **
+**Size:**
 11
 ### Filepath
-**Type: **
+**Type:**
 VARCHAR
-**Size: **
+**Size:**
 200
 ### Release_Year
 **Type: **
