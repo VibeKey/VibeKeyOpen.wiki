@@ -11,6 +11,7 @@ User level identifies what kind of user the user is.  Currently there are define
 
 ### Id
 **Type: **
+**Type: **
 INT
 **Size: **
 11
