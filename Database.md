@@ -11,42 +11,50 @@ User level identifies what kind of user the user is.  Currently there are define
 
 ### Id
 **Type:**
- INT 
+ INT
+
 **Size:**
  11
 ### Filepath
 **Type:**
- VARCHAR 
+ VARCHAR
+
 **Size:**
  200
 ### Release_Year
 **Type:**
- YEAR 
+ YEAR
+
 **Size:**
  (Default)
 ### Length
 **Type:**
- TIME 
+ TIME
+
 **Size:**
  (Default)
 ### Artist
 **Type:**
- VARCHAR 
+ VARCHAR
+
 **Size:**
  100
 ### Name
 **Type:**
- VARCHAR 
+ VARCHAR
+
 **Size:**
  100
 ### Genre
 **Type:**
- VARCHAR 
+ VARCHAR
+
 **Size:**
  100
 ### Size
 **Type:**
- Integer 
+ Integer
+
 **Size:**
  11
 
