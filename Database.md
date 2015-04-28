@@ -10,44 +10,44 @@ User level identifies what kind of user the user is.  Currently there are define
 # Media
 
 ### Id
-**Type: ** 
+**Type: **
 INT
-**Size: ** 
+**Size: **
 11
 ### Filepath
-**Type: ** 
+**Type: **
 VARCHAR
-**Size: ** 
+**Size: **
 200
 ### Release_Year
-**Type: ** 
+**Type: **
 YEAR
-**Size: ** 
+**Size: **
 (Default)
 ### Length
-**Type: ** 
+**Type: **
 TIME
-**Size: ** 
+**Size: **
 (Default)
 ### Artist
-**Type: ** 
+**Type: **
 VARCHAR
-**Size: ** 
+**Size: **
 100
 ### Name
-**Type: ** 
+**Type: **
 VARCHAR
-**Size: ** 
+**Size: **
 100
 ### Genre
-**Type: ** 
+**Type: **
 VARCHAR
-**Size: ** 
+**Size: **
 100
 ### Size
-**Type: ** 
+**Type: **
 Integer
-**Size: ** 
+**Size: **
 11
 
 # Channel
