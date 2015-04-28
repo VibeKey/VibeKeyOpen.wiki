@@ -11,44 +11,44 @@ User level identifies what kind of user the user is.  Currently there are define
 
 ### Id
 **Type:**
-INT
+ INT 
 **Size:**
-11
+ 11
 ### Filepath
 **Type:**
-VARCHAR
+ VARCHAR 
 **Size:**
-200
+ 200
 ### Release_Year
-**Type: **
-YEAR
-**Size: **
-(Default)
+**Type:**
+ YEAR 
+**Size:**
+ (Default)
 ### Length
-**Type: **
-TIME
-**Size: **
-(Default)
+**Type:**
+ TIME 
+**Size:**
+ (Default)
 ### Artist
-**Type: **
-VARCHAR
-**Size: **
-100
+**Type:**
+ VARCHAR 
+**Size:**
+ 100
 ### Name
-**Type: **
-VARCHAR
-**Size: **
-100
+**Type:**
+ VARCHAR 
+**Size:**
+ 100
 ### Genre
-**Type: **
-VARCHAR
-**Size: **
-100
+**Type:**
+ VARCHAR 
+**Size:**
+ 100
 ### Size
-**Type: **
-Integer
-**Size: **
-11
+**Type:**
+ Integer 
+**Size:**
+ 11
 
 # Channel
 
