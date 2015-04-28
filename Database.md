@@ -8,6 +8,7 @@ User level identifies what kind of user the user is.  Currently there are define
 ## Profile
 
 # Media
+This is the main object for individual songs, talks, programs and their media file data. The Song object on the database will be used to store a simplified version for playlists.
 
 ### Id
 **Type:**
