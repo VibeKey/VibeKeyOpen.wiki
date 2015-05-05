@@ -11,6 +11,8 @@ User level identifies what kind of user the user is.  Currently there are define
 
 ### [Channel](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#channel-1)
 
+### [Profile](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#profile-1)
+
 # Album
 The album object holds information about music albums and their artists.
 
