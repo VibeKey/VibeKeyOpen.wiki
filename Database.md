@@ -5,11 +5,11 @@
 Users have a username (Username), password (Password), user level (User_level), and screen name (Name).
 User level identifies what kind of user the user is.  Currently there are defined levels: Admin (access to entire site), DJs (can view/modify channel stuff), and normal Users (listen to music/upvote/downvote/request/etc.).  There should also be capability to listen anonymously (just listen, not upvote/downvote/request/etc.), although this will not be reflected in the User table.
 
-## [Album](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#album-1)
+### [Album](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#album-1)
 
-## [Media](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#media-1)
+### [Media](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#media-1)
 
-## [Channel](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#channel-1)
+### [Channel](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#channel-1)
 
 # Album
 The album object holds information about music albums and their artists.
@@ -120,8 +120,26 @@ A radio station channel is stored with an ID and name.
 **Size:**
  45
 
-# Channel
+# Profile
+A profile is used at login and is stored with an ID, description, and icon.
 
-# Playlist
+### ID
+**Type:**
+ INT
 
-# Searcher
+**Size:**
+ 11
+
+### Description
+**Type:**
+ TEXT
+
+**Size:**
+ (Default)
+
+### Icon
+**Type:**
+ VARCHAR
+
+**Size:**
+ 100
