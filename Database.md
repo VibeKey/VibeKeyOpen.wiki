@@ -7,6 +7,45 @@ User level identifies what kind of user the user is.  Currently there are define
 
 ## Profile
 
+# Album
+The album object holds information about music albums and their artists.
+
+### Id
+**Type:**
+ INT
+
+**Size:**
+ 11
+
+### Num_Tracks
+**Type:**
+ INT
+
+**Size:**
+ 11
+
+### Artwork_path
+**Type:**
+ VARCHAR
+
+**Size:**
+ 45
+
+### Artist
+**Type:**
+ VARCHAR
+
+**Size:**
+ 45
+
+### Name
+**Type:**
+ VARCHAR
+
+**Size:**
+ 45
+
+
 # Media
 This is the main object for individual songs, talks, programs and their media file data. The Song object on the database will be used to store a simplified version for playlists.
 
