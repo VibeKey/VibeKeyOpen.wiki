@@ -1,5 +1,7 @@
-## Table of Contents
+# Database Object Reference
 The database is used to store important information required by the back-end for running the media server. It keeps track of information including user credentials, song and album information, and more. The database is purely text relational, and the media server is connected through the Java back-end. In terms of media usage, the database returns local file paths.
+
+## Table of Contents
 
 ### [Album](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#album-1)
 
