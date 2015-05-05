@@ -3,8 +3,8 @@ The iOS application was created to stream Icecast onto a mobile device. The WMHD
 
 ## Table of Contents
 
-### [About](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#about-1)
-### [Screenshot](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#screenshot-1)
+### [About](https://github.com/VibeKey/VibeKeyOpen/wiki/iOS-Application#about-1)
+### [Screenshot](https://github.com/VibeKey/VibeKeyOpen/wiki/iOS-Application#screenshot-1)
 
 ## About
 ### Language Choice
