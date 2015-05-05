@@ -9,6 +9,8 @@ User level identifies what kind of user the user is.  Currently there are define
 
 ## [Media](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#media-1)
 
+## [Channel](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#channel-1)
+
 # Album
 The album object holds information about music albums and their artists.
 
@@ -57,6 +59,7 @@ This is the main object for individual songs, talks, programs and their media fi
 
 **Size:**
  11
+
 ### Filepath
 **Type:**
  VARCHAR
@@ -99,6 +102,23 @@ This is the main object for individual songs, talks, programs and their media fi
 
 **Size:**
  11
+
+# Channel
+A radio station channel is stored with an ID and name.
+
+### Id
+**Type:**
+ INT
+
+**Size:**
+ 11
+
+### Name
+**Type:**
+ VARCHAR
+
+**Size:**
+ 45
 
 # Channel
 
