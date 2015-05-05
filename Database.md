@@ -1,17 +1,18 @@
-[WIP]
-
-# User
-
-Users have a username (Username), password (Password), user level (User_level), and screen name (Name).
-User level identifies what kind of user the user is.  Currently there are defined levels: Admin (access to entire site), DJs (can view/modify channel stuff), and normal Users (listen to music/upvote/downvote/request/etc.).  There should also be capability to listen anonymously (just listen, not upvote/downvote/request/etc.), although this will not be reflected in the User table.
+## Table of Contents
 
 ### [Album](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#album-1)
 
 ### [Media](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#media-1)
 
+### [Song](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#song-1)
+
+### [Playlist](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#playlist-1)
+
 ### [Channel](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#channel-1)
 
 ### [Profile](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#profile-1)
+
+### [User](https://github.com/VibeKey/VibeKeyOpen/wiki/Database#user-1)
 
 # Album
 The album object holds information about music albums and their artists.
@@ -68,12 +69,14 @@ This is the main object for individual songs, talks, programs and their media fi
 
 **Size:**
  200
+
 ### Release_Year
 **Type:**
  YEAR
 
 **Size:**
  (Default)
+
 ### Length
 **Type:**
  TIME
@@ -86,24 +89,68 @@ This is the main object for individual songs, talks, programs and their media fi
 
 **Size:**
  100
+
 ### Name
 **Type:**
  VARCHAR
 
 **Size:**
  100
+
 ### Genre
 **Type:**
  VARCHAR
 
 **Size:**
  100
+
 ### Size
 **Type:**
  Integer
 
 **Size:**
  11
+
+# Song
+The song object is a more simple database object that tracks ID and track_number in a playlist.
+
+### ID
+**Type:**
+ INT
+
+**Size:**
+ 11
+
+### Track_number
+**Type:**
+ INT
+
+**Size:**
+ 11
+
+### SelectCount
+**Type:**
+ INT
+
+**Size:**
+ 11
+
+# Playlist
+The playlist object is a basic object that is stored with an ID and name. The actual playlist contents are stored directly in the Java code on the back-end client.
+
+### ID
+**Type:**
+ INT
+
+**Size:**
+ 11
+
+### Name
+**Type:**
+ VARCHAR
+
+**Size:**
+ 45
 
 # Channel
 A radio station channel is stored with an ID and name.
@@ -145,3 +192,34 @@ A profile is used at login and is stored with an ID, description, and icon.
 
 **Size:**
  100
+
+# User
+A user object stores its login credentials, name, and user level.
+
+### Username
+**Type:**
+ VARCHAR
+
+**Size:**
+ 45
+
+### Password
+**Type:**
+ VARCHAR
+
+**Size:**
+ 45
+
+### Name
+**Type:**
+ VARCHAR
+
+**Size:**
+ 45
+
+### User_level
+**Type:**
+ INT
+
+**Size:**
+ 11
