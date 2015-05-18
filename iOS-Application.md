@@ -28,5 +28,21 @@ The Now Playing View is the most developed, containing upvote and downvote toggl
 
 The volume bar is functioning, though as iOS does not give us access to the actual system volume, the volume inside the app was purely conceptual and is the internal application volume, which is not controlled by the system's volume buttons but by tap and drag. The system volume and the app volume must be turned up for sound to play. This feature will most likely be deprecated.
 
+### Stations View
+The stations view is currently targeted to be designed exactly like the iOS default Music app's radio station page. If you go to the Radio tab, you see multiple stations and can search for and add favorite stations.
+
+## Design Requirements
+### IceCast Streaming
+The application should be capable of streaming using the FreeStreamer or some similar library of IceCast/ShoutCast streaming. It should store a small buffer (the app size should not increase as it streams) and should remain memory-efficient. Storing metadata from the stream (song title, artist, station name) are also important.
+
+### Core Data/Account Management
+The application should store persistent data, including account login information (securely) as well as preferred stations.
+
+### iOS Interface Guidelines
+All applications developed for iOS should meet the [iOS Human Interface Guidelines](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html). These are important for any app that plans to be submitted to the Apple App Store.
+
+### Testing with Apple TestFlight
+The application should be tested using [Apple TestFlight](https://developer.apple.com/testflight/). The application should pass Beta App Review and be approved for external beta testing. For more information on this, contact [Jonathan Jungck](jungckjp@rose-hulman.edu).
+
 ## Screenshot
 ![](https://github.com/VibeKey/VibeKeyOpen/blob/master/Documentation/Pictures/iOS_AppLarge.jpg)
