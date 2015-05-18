@@ -22,7 +22,9 @@ FreeStreamer provides excellent documentation on starting a stream in your own p
 ### Application Layout
 The application was set up with a TabBarController connected to several views - including a Stations View, Calendar View, Now Playing View, Search View, Account View, and Settings View. The built in functionality of iOS TabBarControllers allowing the editing and rearranging of the 5 at the bottom of the screen provides additional customization for the user.
 
-The Now Playing View is the most developed, containing upvote and downvote toggle functionality, as well as a play button hooked up to an mp3 file. All icons, images, and art in the app our owned by the Radio Project or are open source and free for use, edited by us.
+The Now Playing View is the most developed, containing upvote and downvote toggle functionality, as well as a play button hooked up to an mp3 file. All icons, images, and art in the app our owned by the Radio Project or are open source and free for use, edited by us. 
+
+The volume bar is functioning, though as iOS does not give us access to the actual system volume, the volume inside the app was purely conceptual and is the internal application volume, which is not controlled by the system's volume buttons but by tap and drag. The system volume and the app volume must be turned up for sound to play. This feature will most likely be deprecated.
 
 ## Screenshot
 ![](https://github.com/VibeKey/VibeKeyOpen/blob/master/Documentation/Pictures/iOS_AppLarge.jpg)
