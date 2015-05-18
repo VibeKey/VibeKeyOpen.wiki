@@ -19,8 +19,10 @@ The iOS application uses a project library called [FreeStreamer](https://github.
 ### How to Use FreeStreamer
 FreeStreamer provides excellent documentation on starting a stream in your own project. Follow the guidelines [here](https://github.com/muhku/FreeStreamer/wiki/Using-the-player-in-your-own-project).
 
-### App Tabs
+### Application Layout
 The application was set up with a TabBarController connected to several views - including a Stations View, Calendar View, Now Playing View, Search View, Account View, and Settings View. The built in functionality of iOS TabBarControllers allowing the editing and rearranging of the 5 at the bottom of the screen provides additional customization for the user.
+
+The Now Playing View is the most developed, containing upvote and downvote toggle functionality, as well as a play button hooked up to an mp3 file. All icons, images, and art in the app our owned by the Radio Project or are open source and free for use, edited by us.
 
 ## Screenshot
 ![](https://github.com/VibeKey/VibeKeyOpen/blob/master/Documentation/Pictures/iOS_AppLarge.jpg)
