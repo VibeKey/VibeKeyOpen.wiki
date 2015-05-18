@@ -4,8 +4,9 @@ The iOS application was created to stream Icecast onto a mobile device. The WMHD
 ## Table of Contents
 
 ### 1. [About](https://github.com/VibeKey/VibeKeyOpen/wiki/iOS-Application#about)
-### 2. [Design Choices](https://github.com/VibeKey/VibeKeyOpen/wiki/iOS-Application#design-choices)
-### 3. [Screenshot](https://github.com/VibeKey/VibeKeyOpen/wiki/iOS-Application#screenshot)
+### 2. [Design Choices](https://github.com/VibeKey/VibeKeyOpen/wiki/iOS-Application#design-requirements)
+### 3. [Design Requirements](https://github.com/VibeKey/VibeKeyOpen/wiki/iOS-Application#design-choices)
+### 4. [Screenshot](https://github.com/VibeKey/VibeKeyOpen/wiki/iOS-Application#screenshot)
 
 ## About
 ### About the iOS Application
@@ -42,7 +43,7 @@ The application should store persistent data, including account login informatio
 All applications developed for iOS should meet the [iOS Human Interface Guidelines](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/index.html). These are important for any app that plans to be submitted to the Apple App Store.
 
 ### Testing with Apple TestFlight
-The application should be tested using [Apple TestFlight](https://developer.apple.com/testflight/). The application should pass Beta App Review and be approved for external beta testing. For more information on this, contact [Jonathan Jungck](jungckjp@rose-hulman.edu).
+The application should be tested using [Apple TestFlight](https://developer.apple.com/testflight/). The application should pass Beta App Review and be approved for external beta testing. For more information on this, contact Jonathan Jungck at jungckjp@rose-hulman.edu.
 
 ## Screenshot
 ![](https://github.com/VibeKey/VibeKeyOpen/blob/master/Documentation/Pictures/iOS_AppLarge.jpg)
