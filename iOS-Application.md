@@ -8,10 +8,12 @@ The iOS application was created to stream Icecast onto a mobile device. The WMHD
 ### 3. [Design Requirements](https://github.com/VibeKey/VibeKeyOpen/wiki/iOS-Application#design-requirements)
 ### 4. [Screenshot](https://github.com/VibeKey/VibeKeyOpen/wiki/iOS-Application#screenshot)
 
+##
 ## About
 ### About the iOS Application
 The initial iOS application was developed as a demo to determine the possibilities in functionality with an IceCast stream. While the original intent was to highly develop the application by the end of the design period with the initial team, our work was called elsewhere and the front-end and database became the primary concern. Much of the application was not developed by the end of the design period, but the initial framework and plan has been set up.
 
+##
 ## Design Choices
 ### Language Choice
 The initial decision was to design the application entirely in the new language Swift. With the many changes in the Swift language (specifically the recent implementation changes in Swift 1.2, we determined that Icecast was more stable and supported by documentation in Objective-C. With the use of **bridging headers**, we were able to use **both Objective-C and Swift together.**
