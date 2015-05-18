@@ -7,6 +7,9 @@ The iOS application was created to stream Icecast onto a mobile device. The WMHD
 ### [Screenshot](https://github.com/VibeKey/VibeKeyOpen/wiki/iOS-Application#screenshot-1)
 
 ## About
+### About the iOS Application
+The initial iOS application was developed as a demo to determine the possibilities in functionality with an IceCast stream. While the original intent was to highly develop the application by the end of the design period with the initial team, our work was called elsewhere and the front-end and database became the primary concern. Much of the application was not developed by the end of the design period, but the initial framework and plan has been set up.
+
 ### Language Choice
 The initial decision was to design the application entirely in the new language Swift. With the many changes in the Swift language (specifically the recent implementation changes in Swift 1.2, we determined that Icecast was more stable and supported by documentation in Objective-C. With the use of **bridging headers**, we were able to use **both Objective-C and Swift together.**
 
@@ -15,6 +18,9 @@ The iOS application uses a project library called [FreeStreamer](https://github.
 
 ### How to Use FreeStreamer
 FreeStreamer provides excellent documentation on starting a stream in your own project. Follow the guidelines [here](https://github.com/muhku/FreeStreamer/wiki/Using-the-player-in-your-own-project).
+
+### App Tabs
+The application was set up with a TabBarController connected to several views - including a Stations View, Calendar View, Now Playing View, Search View, Account View, and Settings View. The built in functionality of iOS TabBarControllers allowing the editing and rearranging of the 5 at the bottom of the screen provides additional customization for the user.
 
 ## Screenshot
 ![](https://github.com/VibeKey/VibeKeyOpen/blob/master/Documentation/Pictures/iOS_AppLarge.jpg)
