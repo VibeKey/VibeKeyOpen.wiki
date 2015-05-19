@@ -35,3 +35,23 @@ Microphone streaming would not interrupt another microphone stream nor audio. In
 
 ### Created By
 Rose Reatherford
+
+## Soundboard
+### Description
+The soundboard should be exactly what it sounds like. This should act as an area where DJs can adjust all aspects of the audio and/or stream.
+
+### Qualities of Completion
+The WMHD Radio Station is pleased with the number of options they have for adjustment.
+
+### Created By
+Rose Reatherford
+
+## Front-End Editing
+### Description
+Users with the correct permissions must be able to edit the front-end. This includes dragging, dropping, resizing, creating, and changing every aspect of the webpage. Code injection should be allowed to an extent. Security should be high.
+
+### Qualities of Completion
+Users are able to completely redesign the front-end only through the web without any code. Code injection should be sanitized where it occurs. All code should be carefully controlled to avoid malicious use. Testing should include malicious code meant to grab cookies and send them to an end-user as well as other standard web security benchmarks. 
+
+### Created By
+Rose Reatherford
