@@ -55,3 +55,10 @@ Users are able to completely redesign the front-end only through the web without
 
 ### Created By
 Rose Reatherford
+
+## iOS Application Requirements
+### Description
+The iOS application has a few requirements, which are listed under the [design requirements](https://github.com/VibeKey/VibeKeyOpen/wiki/iOS-Application#design-requirements) section of the iOS Application page.
+
+### Created By
+Jonathan Jungck
